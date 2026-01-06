@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy | Cardio AI Global Institute</title>
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-deep: #0A2463;
+            --primary-mid: #1E3A8A;
+            --accent-teal: #06B6D4;
+            --accent-coral: #FB7185;
+            --accent-purple: #8B5CF6;
+            --accent-gold: #FBBF24;
+            --accent-green: #10B981;
+            --neutral-dark: #1F2937;
+            --neutral-light: #F9FAFB;
+            --neutral-mid: #6B7280;
+            --bg-gradient: linear-gradient(135deg, #0A2463 0%, #1E3A8A 50%, #06B6D4 100%);
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'DM Sans', sans-serif;
+            color: var(--neutral-dark);
+            overflow-x: hidden;
+            background: var(--neutral-light);
+        }
+        
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            border-bottom: 1px solid rgba(10, 36, 99, 0.1);
+        }
+        
+        .nav-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.5rem 2rem;
+        }
+        
+        .logo {
+            font-family: 'Libre Baskerville', serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary-deep);
+            letter-spacing: -0.5px;
+            text-decoration: none;
+        }
+        
+        .logo span {
+            color: var(--accent-teal);
+        }
+        
+        .nav-links {
+            display: flex;
+            gap: 2.5rem;
+            align-items: center;
+        }
+        
+        .nav-links a {
+            text-decoration: none;
+            color: var(--neutral-dark);
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        
+        .nav-links a:hover {
+            color: var(--accent-teal);
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: var(--bg-gradient);
+            padding: 10rem 2rem 4rem;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero-content {
+            max-width: 900px;
+            margin: 0 auto;
+            text-align: center;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .hero h1 {
+            font-family: 'Libre Baskerville', serif;
+            font-size: 3.5rem;
+            color: white;
+            line-height: 1.2;
+            margin-bottom: 1rem;
+            animation: fadeInUp 0.8s ease-out;
+        }
+        
+        .last-updated {
+            color: rgba(255, 255, 255, 0.85);
+            font-size: 1rem;
+            font-weight: 500;
+            animation: fadeInUp 0.8s ease-out 0.2s backwards;
+        }
+        
+        /* Content Section */
+        .content-section {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 4rem 2rem;
+        }
+        
+        .content-card {
+            background: white;
+            padding: 3rem;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+            margin-bottom: 2rem;
+        }
+        
+        .section-title {
+            font-family: 'Libre Baskerville', serif;
+            font-size: 1.8rem;
+            color: var(--primary-deep);
+            margin-bottom: 1.5rem;
+            padding-bottom: 1rem;
+            border-bottom: 3px solid var(--accent-teal);
+        }
+        
+        .subsection-title {
+            font-family: 'Libre Baskerville', serif;
+            font-size: 1.3rem;
+            color: var(--primary-deep);
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+        }
+        
+        p {
+            color: var(--neutral-dark);
+            line-height: 1.8;
+            margin-bottom: 1.5rem;
+        }
+        
+        ul, ol {
+            margin-left: 2rem;
+            margin-bottom: 1.5rem;
+        }
+        
+        ul li, ol li {
+            color: var(--neutral-dark);
+            line-height: 1.8;
+            margin-bottom: 0.75rem;
+        }
+        
+        strong {
+            color: var(--primary-deep);
+            font-weight: 600;
+        }
+        
+        .highlight-box {
+            background: rgba(6, 182, 212, 0.05);
+            border-left: 4px solid var(--accent-teal);
+            padding: 1.5rem;
+            border-radius: 10px;
+            margin: 2rem 0;
+        }
+        
+        .highlight-box p {
+            margin-bottom: 0;
+        }
+        
+        .contact-box {
+            background: var(--bg-gradient);
+            color: white;
+            padding: 2.5rem;
+            border-radius: 20px;
+            text-align: center;
+            margin-top: 3rem;
+        }
+        
+        .contact-box h3 {
+            font-family: 'Libre Baskerville', serif;
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .contact-box p {
+            color: rgba(255, 255, 255, 0.95);
+            margin-bottom: 1.5rem;
+        }
+        
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+            align-items: center;
+        }
+        
+        .contact-info a {
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            transition: opacity 0.3s;
+        }
+        
+        .contact-info a:hover {
+            opacity: 0.8;
+        }
+        
+        /* Footer */
+        footer {
+            background: var(--primary-deep);
+            color: rgba(255, 255, 255, 0.8);
+            padding: 4rem 2rem 2rem;
+        }
+        
+        .footer-container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+        
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 4rem;
+            margin-bottom: 3rem;
+        }
+        
+        .footer-brand h3 {
+            font-family: 'Libre Baskerville', serif;
+            font-size: 1.5rem;
+            color: white;
+            margin-bottom: 1rem;
+        }
+        
+        .footer-brand p {
+            line-height: 1.7;
+            margin-bottom: 1.5rem;
+        }
+        
+        .footer-column h4 {
+            font-family: 'Libre Baskerville', serif;
+            color: white;
+            margin-bottom: 1.5rem;
+            font-size: 1.1rem;
+        }
+        
+        .footer-column ul {
+            list-style: none;
+            margin: 0;
+        }
+        
+        .footer-column ul li {
+            margin-bottom: 0.75rem;
+        }
+        
+        .footer-column a {
+            color: rgba(255, 255, 255, 0.8);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .footer-column a:hover {
+            color: var(--accent-teal);
+        }
+        
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: 2rem;
+            text-align: center;
+            font-size: 0.9rem;
+        }
+        
+        /* Responsive */
+        @media (max-width: 1024px) {
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+            
+            .hero {
+                padding: 8rem 1.5rem 3rem;
+            }
+            
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .content-card {
+                padding: 2rem;
+            }
+            
+            .section-title {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <a href="cardio-ai-institute.html" class="logo">
+                Cardio<span>AI</span> Institute
+            </a>
+            <div class="nav-links">
+                <a href="cardio-ai-institute.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="cardio-ai-institute.html#cailp">CAILP</a>
+                <a href="research-innovation.html">Research</a>
+                <a href="case-studies.html">Case Studies</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Privacy Policy</h1>
+            <p class="last-updated">Last Updated: January 6, 2026</p>
+        </div>
+    </section>
+
+    <!-- Content Section -->
+    <section class="content-section">
+        <!-- Introduction -->
+        <div class="content-card">
+            <h2 class="section-title">Introduction</h2>
+            <p>
+                Cardio AI Global Institute ("we," "our," or "us") is committed to protecting your privacy and ensuring the security of your personal information. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website, use our services, participate in our programs, or interact with us in any way.
+            </p>
+            <p>
+                Please read this Privacy Policy carefully. By accessing or using our services, you acknowledge that you have read, understood, and agree to be bound by the terms of this Privacy Policy. If you do not agree with the terms of this Privacy Policy, please do not access or use our services.
+            </p>
+            <div class="highlight-box">
+                <p><strong>HIPAA Compliance Notice:</strong> For participants in our clinical programs and research studies, we maintain strict compliance with the Health Insurance Portability and Accountability Act (HIPAA) and other applicable healthcare privacy regulations.</p>
+            </div>
+        </div>
+
+        <!-- Information We Collect -->
+        <div class="content-card">
+            <h2 class="section-title">1. Information We Collect</h2>
+            
+            <h3 class="subsection-title">1.1 Personal Information</h3>
+            <p>We may collect the following types of personal information:</p>
+            <ul>
+                <li><strong>Contact Information:</strong> Name, email address, phone number, mailing address</li>
+                <li><strong>Professional Information:</strong> Job title, organization, professional credentials, medical license numbers (for healthcare professionals)</li>
+                <li><strong>Account Information:</strong> Username, password, and account preferences</li>
+                <li><strong>Program Application Information:</strong> Educational background, work experience, research interests, letters of recommendation</li>
+                <li><strong>Payment Information:</strong> Billing address, payment method details (processed securely through third-party payment processors)</li>
+            </ul>
+            
+            <h3 class="subsection-title">1.2 Protected Health Information (PHI)</h3>
+            <p>For participants in our research studies and clinical programs, we may collect:</p>
+            <ul>
+                <li>Medical history and clinical data</li>
+                <li>Cardiovascular risk factors and assessment results</li>
+                <li>Laboratory and diagnostic test results</li>
+                <li>Treatment and medication information</li>
+                <li>Data from medical imaging and wearable devices</li>
+            </ul>
+            <p><strong>Note:</strong> All PHI is collected, stored, and processed in compliance with HIPAA regulations and other applicable healthcare privacy laws.</p>
+            
+            <h3 class="subsection-title">1.3 Technical Information</h3>
+            <p>We automatically collect certain information when you visit our website:</p>
+            <ul>
+                <li>IP address and device identifiers</li>
+                <li>Browser type and version</li>
+                <li>Operating system</li>
+                <li>Referring URLs and pages visited</li>
+                <li>Time and date of visits</li>
+                <li>Clickstream data</li>
+            </ul>
+            
+            <h3 class="subsection-title">1.4 Cookies and Tracking Technologies</h3>
+            <p>We use cookies, web beacons, and similar tracking technologies to enhance your experience and collect information about usage patterns. You can control cookie settings through your browser preferences.</p>
+        </div>
+
+        <!-- How We Use Information -->
+        <div class="content-card">
+            <h2 class="section-title">2. How We Use Your Information</h2>
+            <p>We use the information we collect for the following purposes:</p>
+            
+            <h3 class="subsection-title">2.1 Service Delivery</h3>
+            <ul>
+                <li>Providing access to our programs, courses, and educational materials</li>
+                <li>Processing applications for CAILP and other programs</li>
+                <li>Conducting research studies and clinical validation</li>
+                <li>Delivering customer support and responding to inquiries</li>
+                <li>Administering accounts and processing payments</li>
+            </ul>
+            
+            <h3 class="subsection-title">2.2 Research and Development</h3>
+            <ul>
+                <li>Advancing cardiovascular AI research and innovation</li>
+                <li>Developing and validating AI algorithms and models</li>
+                <li>Publishing research findings (with appropriate anonymization)</li>
+                <li>Contributing to scientific knowledge in cardiovascular medicine</li>
+            </ul>
+            
+            <h3 class="subsection-title">2.3 Communications</h3>
+            <ul>
+                <li>Sending program updates and educational content</li>
+                <li>Providing notifications about research opportunities</li>
+                <li>Distributing newsletters and announcements</li>
+                <li>Responding to feedback and questions</li>
+            </ul>
+            
+            <h3 class="subsection-title">2.4 Analytics and Improvement</h3>
+            <ul>
+                <li>Analyzing website usage and user behavior</li>
+                <li>Improving our services and user experience</li>
+                <li>Conducting quality assurance and performance monitoring</li>
+                <li>Developing new programs and features</li>
+            </ul>
+        </div>
+
+        <!-- Information Sharing -->
+        <div class="content-card">
+            <h2 class="section-title">3. How We Share Your Information</h2>
+            <p>We may share your information in the following circumstances:</p>
+            
+            <h3 class="subsection-title">3.1 With Your Consent</h3>
+            <p>We may share your information when you provide explicit consent or direct us to do so.</p>
+            
+            <h3 class="subsection-title">3.2 Research Partners and Collaborators</h3>
+            <p>We may share de-identified or anonymized data with academic institutions, healthcare systems, and research partners for collaborative studies. All data sharing agreements comply with HIPAA and include appropriate data use agreements.</p>
+            
+            <h3 class="subsection-title">3.3 Service Providers</h3>
+            <p>We work with third-party service providers who assist with:</p>
+            <ul>
+                <li>Website hosting and cloud infrastructure</li>
+                <li>Payment processing</li>
+                <li>Email delivery and communications</li>
+                <li>Data analytics and business intelligence</li>
+                <li>Customer relationship management</li>
+            </ul>
+            <p>These providers are contractually obligated to protect your information and use it only for specified purposes.</p>
+            
+            <h3 class="subsection-title">3.4 Legal Requirements</h3>
+            <p>We may disclose information when required by law, court order, or government regulation, or when we believe disclosure is necessary to:</p>
+            <ul>
+                <li>Comply with legal obligations</li>
+                <li>Protect our rights and property</li>
+                <li>Prevent fraud or abuse</li>
+                <li>Protect the safety of users or the public</li>
+            </ul>
+            
+            <h3 class="subsection-title">3.5 Business Transfers</h3>
+            <p>In the event of a merger, acquisition, reorganization, or sale of assets, your information may be transferred as part of the transaction, subject to the same privacy protections.</p>
+        </div>
+
+        <!-- Data Security -->
+        <div class="content-card">
+            <h2 class="section-title">4. Data Security</h2>
+            <p>We implement comprehensive security measures to protect your information:</p>
+            
+            <h3 class="subsection-title">4.1 Technical Safeguards</h3>
+            <ul>
+                <li>Encryption of data in transit and at rest (TLS 1.3, AES-256)</li>
+                <li>Secure access controls and authentication</li>
+                <li>Regular security audits and vulnerability assessments</li>
+                <li>Intrusion detection and prevention systems</li>
+                <li>Automated backup and disaster recovery procedures</li>
+            </ul>
+            
+            <h3 class="subsection-title">4.2 Administrative Safeguards</h3>
+            <ul>
+                <li>HIPAA-compliant policies and procedures</li>
+                <li>Employee training on data privacy and security</li>
+                <li>Strict access controls based on role and need-to-know</li>
+                <li>Regular security awareness programs</li>
+                <li>Incident response and breach notification procedures</li>
+            </ul>
+            
+            <h3 class="subsection-title">4.3 Physical Safeguards</h3>
+            <ul>
+                <li>Secure data centers with 24/7 monitoring</li>
+                <li>Restricted physical access to facilities</li>
+                <li>Environmental controls and redundancy</li>
+            </ul>
+            
+            <div class="highlight-box">
+                <p><strong>Important:</strong> While we implement robust security measures, no method of transmission or storage is 100% secure. We cannot guarantee absolute security but are committed to protecting your information using industry best practices.</p>
+            </div>
+        </div>
+
+        <!-- Your Rights -->
+        <div class="content-card">
+            <h2 class="section-title">5. Your Rights and Choices</h2>
+            <p>You have the following rights regarding your personal information:</p>
+            
+            <h3 class="subsection-title">5.1 Access and Portability</h3>
+            <p>You have the right to request access to your personal information and receive a copy in a structured, commonly used format.</p>
+            
+            <h3 class="subsection-title">5.2 Correction</h3>
+            <p>You may request correction of inaccurate or incomplete personal information.</p>
+            
+            <h3 class="subsection-title">5.3 Deletion</h3>
+            <p>You may request deletion of your personal information, subject to legal retention requirements and legitimate business needs.</p>
+            
+            <h3 class="subsection-title">5.4 Opt-Out</h3>
+            <p>You can opt out of:</p>
+            <ul>
+                <li>Marketing communications (via unsubscribe links in emails)</li>
+                <li>Non-essential cookies (through browser settings)</li>
+                <li>Data sharing for research (where applicable)</li>
+            </ul>
+            
+            <h3 class="subsection-title">5.5 HIPAA Rights</h3>
+            <p>For research participants, you have additional rights under HIPAA:</p>
+            <ul>
+                <li>Right to receive a Notice of Privacy Practices</li>
+                <li>Right to request restrictions on uses and disclosures</li>
+                <li>Right to request confidential communications</li>
+                <li>Right to an accounting of disclosures</li>
+            </ul>
+            
+            <p><strong>To exercise your rights, contact us at:</strong> privacy@cardioailive.com</p>
+        </div>
+
+        <!-- Data Retention -->
+        <div class="content-card">
+            <h2 class="section-title">6. Data Retention</h2>
+            <p>We retain your information for as long as necessary to fulfill the purposes outlined in this Privacy Policy, unless a longer retention period is required or permitted by law.</p>
+            
+            <h3 class="subsection-title">Retention Periods:</h3>
+            <ul>
+                <li><strong>Account Information:</strong> Duration of account plus 7 years</li>
+                <li><strong>Research Data:</strong> As required by research protocols and regulatory requirements (typically 7-25 years)</li>
+                <li><strong>Clinical Data:</strong> As required by HIPAA and state medical record laws</li>
+                <li><strong>Marketing Data:</strong> Until you opt out or 3 years of inactivity</li>
+                <li><strong>Website Analytics:</strong> 2 years</li>
+            </ul>
+        </div>
+
+        <!-- International Users -->
+        <div class="content-card">
+            <h2 class="section-title">7. International Data Transfers</h2>
+            <p>Our operations are primarily based in the United States. If you access our services from outside the U.S., your information may be transferred to, stored, and processed in the United States or other countries where our service providers operate.</p>
+            <p>We implement appropriate safeguards for international data transfers, including:</p>
+            <ul>
+                <li>Standard Contractual Clauses approved by regulatory authorities</li>
+                <li>Privacy Shield frameworks (where applicable)</li>
+                <li>Adequacy decisions by relevant authorities</li>
+            </ul>
+        </div>
+
+        <!-- Children's Privacy -->
+        <div class="content-card">
+            <h2 class="section-title">8. Children's Privacy</h2>
+            <p>Our services are not directed to individuals under 18 years of age. We do not knowingly collect personal information from children. If you become aware that a child has provided us with personal information, please contact us immediately, and we will take steps to delete such information.</p>
+        </div>
+
+        <!-- Third-Party Links -->
+        <div class="content-card">
+            <h2 class="section-title">9. Third-Party Websites and Services</h2>
+            <p>Our website may contain links to third-party websites, applications, and services. We are not responsible for the privacy practices of these third parties. We encourage you to review the privacy policies of any third-party services you access through our platform.</p>
+        </div>
+
+        <!-- California Privacy Rights -->
+        <div class="content-card">
+            <h2 class="section-title">10. California Privacy Rights</h2>
+            <p>If you are a California resident, you have additional rights under the California Consumer Privacy Act (CCPA):</p>
+            <ul>
+                <li>Right to know what personal information is collected, used, and shared</li>
+                <li>Right to delete personal information</li>
+                <li>Right to opt out of the sale of personal information (we do not sell personal information)</li>
+                <li>Right to non-discrimination for exercising CCPA rights</li>
+            </ul>
+            <p>To exercise these rights, contact us at: privacy@cardioailive.com or call +1 (614) 967-8728</p>
+        </div>
+
+        <!-- Updates to Policy -->
+        <div class="content-card">
+            <h2 class="section-title">11. Changes to This Privacy Policy</h2>
+            <p>We may update this Privacy Policy from time to time to reflect changes in our practices, technology, legal requirements, or other factors. We will notify you of material changes by:</p>
+            <ul>
+                <li>Posting the updated policy on our website with a new "Last Updated" date</li>
+                <li>Sending email notifications to registered users</li>
+                <li>Providing prominent notice on our website</li>
+            </ul>
+            <p>Your continued use of our services after the effective date of any changes constitutes acceptance of the updated Privacy Policy.</p>
+        </div>
+
+        <!-- Contact Information -->
+        <div class="contact-box">
+            <h3>Questions About Our Privacy Policy?</h3>
+            <p>If you have questions, concerns, or requests regarding this Privacy Policy or our privacy practices, please contact us:</p>
+            <div class="contact-info">
+                <div>
+                    <strong>Email:</strong> <a href="mailto:privacy@cardioailive.com">privacy@cardioailive.com</a>
+                </div>
+                <div>
+                    <strong>Phone:</strong> <a href="tel:+16149678728">+1 (614) 967-8728</a>
+                </div>
+                <div>
+                    <strong>Mail:</strong> Cardio AI Global Institute<br>
+                    Privacy Office<br>
+                    Dublin, Ohio
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>CardioAI Institute</h3>
+                    <p>
+                        Leading the global advancement of artificial intelligence in cardiovascular medicine through education, research, and innovation.
+                    </p>
+                    <p style="margin-top: 1.5rem;">
+                        📍 Dublin, Ohio & San Francisco, CA<br>
+                        🌐 www.cardioailive.com<br>
+                        📧 support@cardioailive.com<br>
+                        📞 +1 (614) 967-8728
+                    </p>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Programs</h4>
+                    <ul>
+                        <li><a href="https://cardioai-leadership-program-overvie.vercel.app/" target="_blank">CAILP Overview</a></li>
+                        <li><a href="https://cardioai-leadership-program.vercel.app/" target="_blank">CAILP Application</a></li>
+                        <li><a href="https://cardioai-brochure.vercel.app/" target="_blank">Program Brochure</a></li>
+                        <li><a href="https://partnership-form-theta.vercel.app/" target="_blank">Partner with Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="research-innovation.html">Research</a></li>
+                        <li><a href="https://cardioailive.com/press-release" target="_blank">Publications</a></li>
+                        <li><a href="https://hf-use-case.vercel.app/" target="_blank">Case Studies</a></li>
+                        <li><a href="https://cardioai-tech-explorer.vercel.app/" target="_blank">Tech Explorer</a></li>
+                        <li><a href="https://cardioailive.com/blog" target="_blank">Blog</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Connect</h4>
+                    <ul>
+                        <li><a href="https://www.linkedin.com/company/101103459/admin/dashboard/" target="_blank">LinkedIn</a></li>
+                        <li><a href="https://cardioailive.com/blog" target="_blank">Newsletter</a></li>
+                        <li><a href="https://research-contact-form.vercel.app/" target="_blank">Contact Research</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Cardio AI Global Institute. All rights reserved. | <a href="privacy-policy.html" style="color: rgba(255,255,255,0.8);">Privacy Policy</a> | <a href="#" style="color: rgba(255,255,255,0.8);">Terms of Use</a></p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
